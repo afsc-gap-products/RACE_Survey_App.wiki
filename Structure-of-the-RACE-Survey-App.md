@@ -110,7 +110,7 @@ On the G drive, first copy the zipped versions of the app (lite and full) and th
 
 ## Step 1 – Ensure all files are updated
 
-You can refer to the spreadsheet ![here](https://docs.google.com/spreadsheets/d/1V-jY808DWnWPu_90WDWBxW8Ih91XwlcGRWwzmopv9os/edit) for the files that should be regularly updated on the survey app, as well as the POC for each document. New versions of the files must be places in the `files` folder on the G drive in the correct subdirectory. 
+You can refer to the spreadsheet [here](https://docs.google.com/spreadsheets/d/1V-jY808DWnWPu_90WDWBxW8Ih91XwlcGRWwzmopv9os/edit) for the files that should be regularly updated on the survey app, as well as the POC for each document. New versions of the files must be places in the `files` folder on the G drive in the correct subdirectory. 
 
 - Ensure the previous version of the file is deleted to avoid confusion between versions
 - **Important!** ensure the file path and name matches the path in the `url_loc` column of the survey_app_data spreadsheet EXACTLY
