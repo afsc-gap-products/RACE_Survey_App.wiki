@@ -1,4 +1,4 @@
-Many of the content elements on the app are maintained in a [Google Spreadsheet](https://docs.google.com/spreadsheets/d/1AIQ0JEUA20D-g32uRQfRMZb0wW4SXl2n8Lwb_62uW-o/edit#gid=0).
+Many of the content elements on the app are maintained in a [Google Spreadsheet](https://docs.google.com/spreadsheets/d/1AIQ0JEUA20D-g32uRQfRMZb0wW4SXl2n8Lwb_62uW-o/edit#gid=0). All the information associated with the survey app can be found in [this folder](https://drive.google.com/drive/folders/1KoOCGzrBn7u6YuoxpRW-VBAuJt3ZBOAy) on google drive.
 
 This spreadsheet functions as the primary content management system for the app. Most routine annual updates (links, text, section organization, task lists) should be made here rather than directly editing HTML files.
 
@@ -127,7 +127,7 @@ You can refer to the spreadsheet [here](https://docs.google.com/spreadsheets/d/1
   - Links work locally (run the `checkLinks` code that is currently commented out on lines 37-39)
   - Pages render as expected
   - Sections appear correctly grouped
-- Recommended to keep `remake_species_pages` set to FALSE. This will ensure that the pages on the survey app under Species ID -> Fish ID by Taxa do not re-render. This will take an extended amount of time and generally is not necessary as content doesn't change
+- Recommended to keep `remake_species_pages` set to FALSE. This will ensure that the pages on the survey app under Species ID -> Fish ID by Taxa do not re-render. This will take an extended amount of time and generally is not necessary as content doesn't change. The data for these pages is pulled from the `survey_app_species_id` [spreadsheet](https://docs.google.com/spreadsheets/d/172nNe_qrK0CWGNC4kR9gh27B-nyTgEj03uf4opGv5iU/edit?gid=1291948377#gid=1291948377) in google drive.
 
 
 ## Step 4 – Commit Changes
