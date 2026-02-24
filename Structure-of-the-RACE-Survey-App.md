@@ -103,43 +103,45 @@ When changes are made in the Google Sheet:
 
 To ensure updates are consistent and reproducible each year:
 
+## Step 0 - Create archive of previous Survey app
+
+On the G drive, first copy the zipped versions of the app (lite and full) and the entire RACE_Survey_App folder to the appropriate year subfolder in the  RACE_Survey_App Archive folder. This will ensure that we maintain a record of each year's survey app for posterity.
+
 
 ## Step 1 – Ensure all files are updated
 
 You can refer to the spreadsheet ![here](https://docs.google.com/spreadsheets/d/1V-jY808DWnWPu_90WDWBxW8Ih91XwlcGRWwzmopv9os/edit) for the files that should be regularly updated on the survey app, as well as the POC for each document. New versions of the files must be places in the `files` folder on the G drive in the correct subdirectory. 
 
 - Ensure the previous version of the file is deleted to avoid confusion between versions
-- **Important** ensure the file path and name matches the path in the `url_loc` colu
+- **Important** ensure the file path and name matches the path in the `url_loc` column of the survey_app_data spreadsheet EXACTLY
 
 
-## Step 1 – Update the Google Sheet
-
-- Update links (`url_loc`)
-- Update text (`title`)
-- Reorganize sections (`section`)
-- Update task list (`task_list_data` tab)
-
-## Step 2 – Sync Files
-
-- Confirm all linked files exist in:
-  - The G: drive `files/` folder
-  - Your local repository `files/` folder
-- If needed, copy the latest `files/` folder from the G: drive.
+## Step 2 – Update the Google Sheet content, if needed
 
 ## Step 3 – Rebuild the App
 
 - Run `run.R`
 - Confirm:
+  - The correct surveys are being rendered (i.e. the `srvys` variable on line 14 includes either `GOA` or `AI`, as appropriate for the year)
   - No errors in the console
+  - Links work locally (run the `checkLinks` code that is currently commented out on lines 37-39)
   - Pages render as expected
   - Sections appear correctly grouped
-  - Links work locally
+- Recommended to keep `remake_species_pages` set to FALSE. This will ensure that the pages on the survey app under Species ID -> Fish ID by Taxa do not re-render. This will take an extended amount of time and generally is not necessary as content doesn't change
+- 
 
 ## Step 4 – Commit Changes
 
 - Commit updated code (if applicable).
-- Do **not** commit large data files from `files/`.
+- Do **not** commit data files from `files/`. These are already exempted using the .gitignore file
 - Push changes to GitHub.
+
+## Step 5 – Launch version
+
+- When the app is completed for that year, create a new version on Github
+- Also, create a full zipped file on the G drive and a "lite" zipped file that excludes videos to make the app smaller and more manageable. 
+- Ensure the new version of the survey app is present on the "golden image" versions of the Wheelhouse and Metis computers.
+- Email RACE that the new version is ready to be copied and carried up for the survey!
 
 ---
 
@@ -148,8 +150,6 @@ You can refer to the spreadsheet ![here](https://docs.google.com/spreadsheets/d/
 - Case mismatches in `section` column
 - Trailing spaces in section names
 - Broken or outdated links in `url_loc`
-- Forgetting to sync the `files/` folder from the G: drive
-- Spreadsheet rows reordered unintentionally
 
 ---
 
