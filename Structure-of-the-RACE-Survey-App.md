@@ -128,7 +128,7 @@ You can refer to the spreadsheet [here](https://docs.google.com/spreadsheets/d/1
   - Pages render as expected
   - Sections appear correctly grouped
 - Recommended to keep `remake_species_pages` set to FALSE. This will ensure that the pages on the survey app under Species ID -> Fish ID by Taxa do not re-render. This will take an extended amount of time and generally is not necessary as content doesn't change
-- 
+
 
 ## Step 4 – Commit Changes
 
@@ -152,11 +152,3 @@ You can refer to the spreadsheet [here](https://docs.google.com/spreadsheets/d/1
 - Broken or outdated links in `url_loc`
 
 ---
-
-# Key Principle
-
-The Google Sheet controls most content.  
-`run.R` pulls that content.  
-The `sub_tasks/` scripts render it.  
-
-If something looks wrong on the app, first check the spreadsheet.
