@@ -112,13 +112,15 @@ On the G drive, first copy the zipped versions of the app (lite and full) and th
 
 ## Step 1 – Ensure all files are updated
 
-You can refer to the spreadsheet [here](https://docs.google.com/spreadsheets/d/1V-jY808DWnWPu_90WDWBxW8Ih91XwlcGRWwzmopv9os/edit) for the files that should be regularly updated on the survey app, as well as the POC for each document. New versions of the files must be places in the `files` folder on the G drive in the correct subdirectory. 
+You can refer to the spreadsheet [here](https://docs.google.com/spreadsheets/d/1V-jY808DWnWPu_90WDWBxW8Ih91XwlcGRWwzmopv9os/edit) for the files that should be regularly updated on the survey app, as well as the POC for each document. New versions of the files must be places in the `files` folder on the G drive in the correct subdirectory. I recommend sending an email requesting files in February each year. It is helpful to have people upload the files to a google poll link so they are all found in one place. 
 
 - Ensure the previous version of the file is deleted to avoid confusion between versions
 - **Important!** ensure the file path and name matches the path in the `url_loc` column of the survey_app_data spreadsheet EXACTLY
 
 
 ## Step 2 – Update the Google Sheet content, if needed
+
+Content here: [Google Spreadsheet](https://docs.google.com/spreadsheets/d/1AIQ0JEUA20D-g32uRQfRMZb0wW4SXl2n8Lwb_62uW-o/edit#gid=0)
 
 ## Step 3 – Rebuild the App
 
