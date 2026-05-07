@@ -145,10 +145,12 @@ Content here: [Google Spreadsheet](https://docs.google.com/spreadsheets/d/1AIQ0J
 - When the app is completed for that year, create a new version on Github
 - Generate zipped versions on G drive. 
 >   1. Open Command Prompt
->   2. Set path for 7zip 
+>   2. Add 7Zip to your 'path' so the system can access the program 
 > 	`set PATH=%PATH%;C:\Program Files\7-Zip\`
+>   3. Navigate to the G drive
+>       `G:`
 >   3. Navigate to survey app folder
-> 	`G: cd RACE_Survey_App`
+> 	`cd RACE_Survey_App`
 >   4. Zip folder without movie files (Note that this will trigger an error if a zip folder of the same name already exists)   
 > 	`7z a -tzip ../RACE_Survey_App_Lite.zip * "-xr!*.mp4" "-xr!*.mov" "-xr!*.avi" "-xr!*.wmv" "-xr!*.mkv" "-xr!*.flv"`
 >   5. Zip folder with movie files      
