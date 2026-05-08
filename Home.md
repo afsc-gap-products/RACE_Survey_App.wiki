@@ -149,11 +149,11 @@ Content here: [Google Spreadsheet](https://docs.google.com/spreadsheets/d/1AIQ0J
 > 	`set PATH=%PATH%;C:\Program Files\7-Zip\`
 >   3. Navigate to the G drive
 >       `G:`
->   3. Navigate to survey app folder
-> 	`cd RACE_Survey_App`
->   4. Zip folder without movie files (Note that this will trigger an error if a zip folder of the same name already exists)   
+>   4. Navigate to survey app folder
+> 	`cd G:/RACE_Survey_App`
+>   5. Zip folder without movie files (Note that this will trigger an error if a zip folder of the same name already exists)   
 > 	`7z a -tzip ../RACE_Survey_App_Lite.zip * "-xr!*.mp4" "-xr!*.mov" "-xr!*.avi" "-xr!*.wmv" "-xr!*.mkv" "-xr!*.flv"`
->   5. Zip folder with movie files      
+>   6. Zip folder with movie files      
 > 	`7z a -tzip ../RACE_Survey_App.zip *`
 - Ensure the new version of the survey app is present on the "golden image" versions of the Wheelhouse and Metis computers.
 - Email RACE that the new version is ready to be copied and carried up for the survey!
