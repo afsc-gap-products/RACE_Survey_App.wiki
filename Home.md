@@ -128,7 +128,7 @@ Content here: [Google Spreadsheet](https://docs.google.com/spreadsheets/d/1AIQ0J
 - Confirm:
   - The correct surveys are being rendered (i.e. the `srvys` variable on line 14 includes either `GOA` or `AI`, as appropriate for the year)
   - No errors in the console
-  - Links work locally (run steps 1 and 2 in the 00_housekeeping.R script)
+  - Links work locally (run the 00_housekeeping.R script)
   - Pages render as expected
   - Sections appear correctly grouped
 - Recommended to keep `remake_species_pages` set to FALSE. This will ensure that the pages on the survey app under Species ID -> Fish ID by Taxa do not re-render. This will take an extended amount of time and generally is not necessary as content doesn't change. The data for these pages is pulled from the `survey_app_species_id` [spreadsheet](https://docs.google.com/spreadsheets/d/172nNe_qrK0CWGNC4kR9gh27B-nyTgEj03uf4opGv5iU/edit?gid=1291948377#gid=1291948377) in google drive.
