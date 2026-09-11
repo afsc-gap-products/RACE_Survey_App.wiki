@@ -1,8 +1,8 @@
 # Structure of the RACE Survey App
 
-Many of the content elements on the app are maintained in a [Google Spreadsheet](https://docs.google.com/spreadsheets/d/1AIQ0JEUA20D-g32uRQfRMZb0wW4SXl2n8Lwb_62uW-o/edit#gid=0). All the information associated with the survey app can be found in [this folder](https://drive.google.com/drive/folders/1KoOCGzrBn7u6YuoxpRW-VBAuJt3ZBOAy) on google drive.
+All the information associated with updating the content of the survey app can be found in [this Google folder](https://drive.google.com/drive/folders/1KoOCGzrBn7u6YuoxpRW-VBAuJt3ZBOAy) on google drive.
 
-This spreadsheet functions as the primary content management system for the app. Most routine annual updates (links, text, section organization, task lists) should be made here rather than directly editing HTML files.
+This [Google Spreadsheet](https://docs.google.com/spreadsheets/d/1AIQ0JEUA20D-g32uRQfRMZb0wW4SXl2n8Lwb_62uW-o/edit#gid=0) functions as the primary content management system for the app. Most routine annual updates (links, text, section organization, task lists) should be made here rather than directly editing HTML files.
 
 ---
 
@@ -25,7 +25,7 @@ To update links according to the year/survey:
   - The local `files/` folder
   - The corresponding location in the G: drive version
 
-> **Important:** Broken links will render on the page but will fail when clicked. Always test links locally before rebuilding the app using the `checkLinks()` function.
+> **Important:** Broken links will render on the page but will fail when clicked. Always test links locally before rebuilding the app using the `subtasks/00_housekeeping.R` script.
 
 ---
 
