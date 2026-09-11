@@ -68,7 +68,7 @@ To reorganize content:
 
 ## `task_list_data` Tab
 
-The **`task_list_data`** tab controls the task list content displayed in the app.
+The **`task_list_data`** tab controls the [task list content](https://afsc-gap-products.github.io/RACE_Survey_App/Tasklists_Beginning_of_Survey_or_Leg.html) displayed in the app.
 
 Key points:
 
@@ -80,7 +80,7 @@ Key points:
 
 ## `taxa_guides` Tab
 
-The **`taxa_guides`** tab controls the taxonomic guides content displayed in the app.
+The **`taxa_guides`** tab controls the [taxonomic guides content](https://afsc-gap-products.github.io/RACE_Survey_App/Species_Info_Species_ID_Guides.html) displayed in the app.
 
 Key points:
 
