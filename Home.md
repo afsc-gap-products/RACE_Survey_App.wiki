@@ -107,12 +107,12 @@ To ensure updates are consistent and reproducible each year:
 
 ## Step 0 - Create archive of previous Survey app
 
-On the G drive, first copy the zipped versions of the app (lite and full) and the entire RACE_Survey_App folder to the appropriate year subfolder in the  RACE_Survey_App Archive folder. This will ensure that we maintain a record of each year's survey app for posterity.
+On the `G drive`, first copy the zipped versions of the app (lite and full), as well as the entire RACE_Survey_App folder to the appropriate year subfolder in the  RACE_Survey_App Archive folder. This will ensure that we maintain a record of each year's survey app for posterity.
 
 
 ## Step 1 – Ensure all files are updated
 
-You can refer to the spreadsheet [here](https://docs.google.com/spreadsheets/d/1V-jY808DWnWPu_90WDWBxW8Ih91XwlcGRWwzmopv9os/edit) for the files that should be regularly updated on the survey app, as well as the POC for each document. New versions of the files must be places in the `files` folder on the G drive in the correct subdirectory. I recommend sending an email requesting files in February each year. It is helpful to have people upload the files to a google poll link so they are all found in one place. 
+You can refer to the spreadsheet [here](https://docs.google.com/spreadsheets/d/1V-jY808DWnWPu_90WDWBxW8Ih91XwlcGRWwzmopv9os/edit) for the files that should be regularly updated on the survey app, as well as the POC for each document. New versions of the files must be places in the `files` folder on the `G drive` in the correct subdirectory. I recommend sending an email requesting files in February each year. It is helpful to have people upload the files to a google poll link so they are all found in one place. 
 
 - Ensure the previous version of the file is deleted to avoid confusion between versions
 - **Important!** ensure the file path and name matches the path in the `url_loc` column of the survey_app_data spreadsheet EXACTLY
@@ -128,11 +128,11 @@ Content here: [Google Spreadsheet](https://docs.google.com/spreadsheets/d/1AIQ0J
 - Confirm:
   - The correct surveys are being rendered (i.e. the `srvys` variable on line 14 includes either `GOA` or `AI`, as appropriate for the year)
   - No errors in the console
-  - Links work locally (run the 00_housekeeping.R script)
+  - Links work locally (run the `00_housekeeping.R` script)
   - Pages render as expected
   - Sections appear correctly grouped
-- Recommended to keep `remake_species_pages` set to FALSE. This will ensure that the pages on the survey app under Species ID -> Fish ID by Taxa do not re-render. This will take an extended amount of time and generally is not necessary as content doesn't change. The data for these pages is pulled from the `survey_app_species_id` [spreadsheet](https://docs.google.com/spreadsheets/d/172nNe_qrK0CWGNC4kR9gh27B-nyTgEj03uf4opGv5iU/edit?gid=1291948377#gid=1291948377) in google drive.
-
+- Recommended to keep `remake_species_pages` set to FALSE. This will ensure that the pages linked on the [Fish ID by Taxa page](https://afsc-gap-products.github.io/RACE_Survey_App/Species_Info_Fish_ID_by_Taxa.html) do not re-render. Otherwise, this will take an extended amount of time and generally is not necessary as content doesn't change. Note: the data for these pages is pulled from the `survey_app_species_id` [spreadsheet](https://docs.google.com/spreadsheets/d/172nNe_qrK0CWGNC4kR9gh27B-nyTgEj03uf4opGv5iU/edit?gid=1291948377#gid=1291948377) in google drive.
+> Tip: Periodically run the entirety of the `subtasks/00_housekeeping.R` script. It will automatically run the first three sections which check link functionality but the script also contains commented out functions to identify duplicate files, orphaned files, and old files to help maintain an organized file system.
 
 ## Step 4 – Commit Changes
 
