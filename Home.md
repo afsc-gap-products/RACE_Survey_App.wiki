@@ -112,7 +112,7 @@ On the `G drive`, first copy the zipped versions of the app (lite and full), as 
 
 ## Step 1 – Ensure all files are updated
 
-You can refer to the spreadsheet [here](https://docs.google.com/spreadsheets/d/1V-jY808DWnWPu_90WDWBxW8Ih91XwlcGRWwzmopv9os/edit) for the files that should be regularly updated on the survey app, as well as the POC for each document. New versions of the files must be places in the `files` folder on the `G drive` in the correct subdirectory. I recommend sending an email requesting files in February each year. It is helpful to have people upload the files to a google poll link so they are all found in one place. 
+You can refer to the spreadsheet [here](https://docs.google.com/spreadsheets/d/1V-jY808DWnWPu_90WDWBxW8Ih91XwlcGRWwzmopv9os/edit) for the files that should be regularly updated on the survey app, as well as the POC for each document. New versions of the files must be places in the `files` folder on the `G drive` in the correct subdirectory. I recommend sending an [email](https://docs.google.com/document/d/1Ghk9mZJqJw5-RLby6Co6HL5iX32aNVmJTU5fRlFkGVQ/edit?tab=t.0) requesting files in February each year. It is helpful to have people upload the files to a [google poll link](https://docs.google.com/forms/d/e/1FAIpQLSe6B1kfnZ9D8kwebVv1vyxODKQjJyaTRcb91XX27v38-rw6Zg/viewform?usp=dialog) so they are all found in one place. 
 
 - Ensure the previous version of the file is deleted to avoid confusion between versions
 - **Important!** ensure the file path and name matches the path in the `url_loc` column of the survey_app_data spreadsheet EXACTLY
@@ -156,7 +156,7 @@ Content here: [Google Spreadsheet](https://docs.google.com/spreadsheets/d/1AIQ0J
 >   6. Zip folder with movie files      
 > 	`7z a -tzip ../RACE_Survey_App.zip *`
 - Ensure the new version of the survey app is present on the "golden image" versions of the Wheelhouse and Metis computers.
-- Email RACE that the new version is ready to be copied and carried up for the survey!
+- (Email)[https://docs.google.com/document/d/16tS6eUIoIkSKA4PwM7Uen7E_FnmApqaDmwRsqHPrUJo/edit?usp=drive_web&ouid=105804473066631278798] RACE that the new version is ready to be copied and carried up for the survey!
 
 ---
 
