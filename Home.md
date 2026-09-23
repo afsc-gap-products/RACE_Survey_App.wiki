@@ -156,7 +156,7 @@ Content here: [Google Spreadsheet](https://docs.google.com/spreadsheets/d/1AIQ0J
 >   6. Zip folder with movie files      
 > 	`7z a -tzip ../RACE_Survey_App.zip *`
 - Ensure the new version of the survey app is present on the "golden image" versions of the Wheelhouse and Metis computers.
-- (Email)[https://docs.google.com/document/d/16tS6eUIoIkSKA4PwM7Uen7E_FnmApqaDmwRsqHPrUJo/edit?usp=drive_web&ouid=105804473066631278798] RACE that the new version is ready to be copied and carried up for the survey!
+- [Email](https://docs.google.com/document/d/16tS6eUIoIkSKA4PwM7Uen7E_FnmApqaDmwRsqHPrUJo/edit?usp=drive_web&ouid=105804473066631278798) RACE that the new version is ready to be copied and carried up for the survey!
 
 ---
 
